@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/critical-minerals-market/tree/main/battery-supply-chain-map
+
 # Global Battery Supply Chain Map
 
 Where does geographic concentration create the biggest supply risk in the
